@@ -1,4 +1,4 @@
-1. 参照快速启动教程完成建图。
+1. 参照[快速启动](https://github.com/I-Quotient-Robotics/mir100_jaco7_robot/wiki/快速启动)教程完成建图。
 2. 修改导航加载地图：修改mir_navigation下navigation.launch中地图名称。
 3. 设置导航点：\
 3.1 关闭建图相关节点，启动导航节点，初始化位置，控制机器人移动到预设位置。\
